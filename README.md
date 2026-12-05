@@ -26,6 +26,12 @@ A leadership scorecard that keeps unverified numbers out of the report and gives
 
 [See the reporting kit](kpi-reporting/README.md) · [Read the executive brief](kpi-reporting/executive-brief.md) · [Open the Excel workbook](kpi-reporting/Executive_KPI_Reporting_Kit.xlsx)
 
+### Executive Travel & Event Logistics Kit
+
+A two-day offsite from the attendee and organizer perspectives, plus a separate calendar and inbox triage scenario.
+
+[Open the logistics kit](travel-event-logistics/README.md) · [Read the calendar and inbox sample](travel-event-logistics/calendar-inbox-triage.md)
+
 ## More work samples
 
 - [Executive Offsite Operations Kit](executive-offsite/README.md): A timed agenda, decision log, and sample schedule change message. See also the [Leadership Decision Board](executive-offsite/leadership-decision-board/README.md) for an offsite contingency decision.

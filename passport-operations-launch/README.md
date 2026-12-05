@@ -1,24 +1,44 @@
-# How I launched a passport and visa operation from scratch
+# How I launched a U.S. Army passport and visa operation
 
-**Chavonne Jeter | Real project | Operations launch and team leadership**
+**Chavonne Jeter | Real project | U.S. Army civilian role, Department of Defense | 2023–2024**
 
-I built and launched a passport and visa processing operation for official travelers. My job was to turn policy requirements into a service the team could run consistently, including when travel was time-sensitive or requirements changed.
+The Army needed a local operation to support official travel in the Pacific. I completed U.S. Department of State training, then turned a physical space into a staffed passport and visa facility. Our scope was official and diplomatic passports and related visa support, not regular tourist passports. I held a Secret clearance in this role.
 
-**[Open the Passport & Visa Operations Launch board in FigJam](https://www.figma.com/board/CYIs7qKqQkudPl6GKMGyty/Passport---Visa-Operations-Launch-%7C-Chavonne-Jeter?node-id=4-44)**  
-See what I built, how I trained the team, and how staff handled incomplete applications and exceptions.
+**First-year reach:** Approximately 2,000 people served, based on my recollection. I recruited, trained, and supervised nine specialists and agents. The facility passed a formal inspection.
 
-## What I owned
+[Open the visual overview in FigJam](https://www.figma.com/board/CYIs7qKqQkudPl6GKMGyty/Passport---Visa-Operations-Launch-%7C-Chavonne-Jeter?node-id=4-44)
 
-- **Set up intake.** I designed the intake process and wrote checklists so staff could review applications and supporting documents for completeness before moving a case forward.
-- **Built and trained the team.** I trained and supervised staff and wrote procedures and training guides so the team had a common reference for handling cases.
-- **Handled exceptions.** I reviewed documentation, coordinated time-sensitive cases, and escalated unfamiliar questions when they required guidance beyond my authority.
+## From an empty facility to a working service
 
-## What changed
+```mermaid
+flowchart TD
+    need["Army identifies a need for official travel support"] --> training["Complete State Department training"]
+    training --> setup["Set up facility and records procedures"]
+    setup --> team["Recruit, train, and schedule nine staff"]
+    team --> launch["Open intake and review applications"]
+    launch --> improve["Publish SharePoint checklists and brief large groups"]
+    improve --> inspect["Lead the facility through formal inspection"]
+```
 
-The service went from a new operation to a functioning facility with a trained team, a defined intake process, and written procedures. The facility passed a formal inspection.
+I wrote procedures and trained staff on what a complete packet looked like. After opening, we made preparation easier with SharePoint checklists, QR-code signage, and group briefings. The goal was to help applicants arrive prepared rather than rely on the office for printing, corrections, or photos. I also scheduled staff coverage so the team could handle daily intake.
 
-I carry the same approach into operations work today: define what must be true before work moves forward, give the team a process they can use, and make it clear when an exception needs to be escalated.
+## How a case moved through the office
 
-*This case study summarizes real work at a high level. It does not include employer documents, applicant or staff information, internal systems, or processing figures.*
+```mermaid
+flowchart TD
+    prepare["Applicant reviews pre-visit guidance"] --> intake["Staff review packet against applicable standards"]
+    intake --> complete{"Packet complete?"}
+    complete -->|"No"| correct["Explain what needs correction"]
+    correct --> intake
+    complete -->|"Yes"| submit["Forward through the approved channel"]
+    submit --> returnDocs["Receive completed documents"]
+    returnDocs --> closeCase["Notify applicant, record pickup, close the file"]
+```
+
+- **Document quality.** I applied State Department standards to supporting documentation and used checklists to help the team review applications consistently. Incomplete submissions did not move forward until corrected.
+- **Visa ownership.** I personally handled the visa workload. For each case, I researched destination-specific requirements, cross-checked the supporting information, and coordinated with the appropriate offices when guidance needed clarification.
+- **Inspection readiness.** I established consistent records practices, including documenting receipt by applicants and keeping records organized for review. I led the office’s first State Department inspection.
+
+*This is a high-level account of my work, not application guidance or an official procedure. It does not include traveler identities, itineraries, internal records, security arrangements, or nonpublic forms. For general context, see the [State Department’s public overview of special-issuance passports](https://travel.state.gov/en/passports/apply/unique-needs/special-issuance-passport.html).*
 
 [Back to the portfolio](../README.md) · [Selected Work PDF](../Chavonne_Jeter_Selected_Work.pdf)

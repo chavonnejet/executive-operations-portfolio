@@ -45,6 +45,6 @@ This scorecard shows how I’d turn three departments’ submissions into an exe
 
 Log the owner, source, period, and applicable numerator and denominator before confirming a result. Keep missing values blank, never zero. Track held items separately with a named next action. Don’t average unrelated rates into one performance score.
 
-[Earlier Excel example: service desk and contact center verification](Executive_KPI_Reporting_Kit.xlsx) · [Back to the portfolio](../README.md)
+[Separate contact center and service desk example](contact-center-example.md) · [Back to the portfolio](../README.md)
 
 *The linked Excel file is a separate example of spreadsheet verification controls; it does not contain this cross-department scorecard.*

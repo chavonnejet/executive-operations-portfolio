@@ -1,29 +1,50 @@
 # Executive KPI Reporting Kit
 
-**Scenario:** Three fictional departments submit October and November 2026 service measures for a monthly operating review. Some November results arrive without enough evidence to report. Leadership needs a verified scorecard, a short brief, and clear follow-up for unresolved items.
+**Monthly business review · Fictional Sales, Operations, and Revenue Cycle Management results**
 
-- [Executive brief](executive-brief.md): one-page readout of the fictional November review.
-- [Download the Excel workbook](Executive_KPI_Reporting_Kit.xlsx): editable tracker, verification controls, and a formula-driven scorecard. The reporting periods are fixed for this demo.
+This scorecard shows how I’d turn three departments’ submissions into an executive readout: verify the inputs, separate movement from target performance, and assign each unresolved item an owner and a next step. All figures, targets, and dates are invented; they are not FlexCare results.
 
-![Executive summary showing confirmed performance and withheld figures](executive-summary.png)
+[Read the executive decision brief](executive-brief.md)
 
-## Reporting process
+## November scorecard
 
-1. Give every measure a named role owner, a target, and a stable definition. Enter rate values as percentages; all six targets in this demo are minimum thresholds.
-2. Enter the current result in **KPI Tracker**. Leave missing results blank. Mark received figures **Tentative** if the owner has not signed off, **Unverified** if the supporting evidence is unclear, or **Confirmed** once checked. Select **Missing** for an absent submission.
-3. Check **Executive Summary**. It shows unconfirmed November values as blank, never zero. Held measures do not count as meeting or missing target. A valid confirmed 0% stays visible.
-4. Read the direction and the target gap separately. An improving result can still miss the target. Percentages are compared in percentage points: 78% minus 72% is **+6 pp**, while 78% minus the 80% target is **−2 pp**.
-5. Carry each unresolved item into the review with an owner and next action. Update the executive brief after rerunning the scorecard; the brief is a dated snapshot, not a live view.
+**6 of 9 measures confirmed; 3 of the 6 meet target.** Held measures are excluded from the target count. Confirmed results only are shown below. The reporting date is December 4, 2026.
 
-## Metric definitions
+| Department / measure | October | November | Target | Change | Result |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Sales · Qualified referral conversion | 22.0% | 24.8% | ≥24% | +2.8 pp | Meets |
+| Sales · New accounts activated | 68 | 76 | ≥75 | +8 | Meets |
+| Operations · On-time starts | 88% | 93% | ≥95% | +5 pp | Below target |
+| Operations · Median referral-to-start time | 3.6 days | 3.1 days | ≤3.0 days | −0.5 days | Above limit |
+| RCM · Clean claim rate | 93% | 95% | ≥96% | +2 pp | Below target |
+| RCM · Initial denial rate | 8.4% | 7.1% | ≤8.0% | −1.3 pp | Meets |
 
-| Measure | Rate definition |
-| --- | --- |
-| Calls answered | Answered inbound calls divided by eligible inbound calls. |
-| Same-day follow-up | Eligible inquiries with a same-day response divided by inquiries due for same-day follow-up. |
-| On-time handoffs | Handoffs completed by the agreed deadline divided by handoffs due. |
-| Checklist completion | Records with a completed checklist divided by records requiring one. |
-| Tickets resolved within SLA | Tickets resolved by their service-level deadline divided by tickets with a deadline in the period. |
-| Access requests within SLA | Access requests completed by their service-level deadline divided by access requests with a deadline in the period. |
+*pp = percentage points. Lower is better for time to start and denial rate. An improving result can still miss target.*
 
-The workbook starts with precomputed fictional rates, not transaction records. For a real review, retain the source, numerator, denominator, and reporting period before marking a value Confirmed. Do not average the six rates into a single score: they measure different populations.
+## Held from the readout
+
+| Measure | Verification status | Owner and next step |
+| --- | --- | --- |
+| Sales · Qualified referrals received | Tentative | Sales Ops Lead to confirm the deduplicated count by Dec 7. |
+| Operations · Capacity utilization | Missing | Operations Lead to submit the staffed-slot report by Dec 7. |
+| RCM · Accounts receivable over 90 days | Unverified | RCM Lead to confirm the aging basis and reconcile to the closing balance by Dec 8. |
+
+## What each measure means
+
+- **Qualified referral conversion:** Qualified referrals with a disposition in the reporting month that converted, divided by all qualified referrals with a disposition in that month.
+- **New accounts activated:** Distinct accounts activated in the reporting month, counted once.
+- **On-time starts:** Starts occurring by their agreed date divided by all starts due in the period.
+- **Referral-to-start time:** Median elapsed days for completed starts in the period, measured from receipt of a complete referral.
+- **Clean claim rate:** Initial claims accepted without correction divided by initial claims submitted.
+- **Initial denial rate:** Initial claims denied on first adjudication divided by initial claims adjudicated. It uses a different denominator than clean claim rate.
+- **Qualified referrals received:** Distinct referrals received in the period and meeting qualification criteria.
+- **Capacity utilization:** Used appointment slots divided by staffed appointment slots.
+- **Accounts receivable over 90 days:** Balance older than 90 days divided by total open receivables, on a consistent aging basis.
+
+## Reporting controls
+
+Log the owner, source, period, and applicable numerator and denominator before confirming a result. Keep missing values blank, never zero. Track held items separately with a named next action. Don’t average unrelated rates into one performance score.
+
+[Earlier Excel example: service desk and contact center verification](Executive_KPI_Reporting_Kit.xlsx) · [Back to the portfolio](../README.md)
+
+*The linked Excel file is a separate example of spreadsheet verification controls; it does not contain this cross-department scorecard.*

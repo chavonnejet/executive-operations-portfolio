@@ -2,7 +2,7 @@
 
 **Chavonne Jeter | Executive support and business process improvement**
 
-I support senior leaders and build practical systems for making decisions, tracking deadlines, and handing work off clearly.
+I’m a business process analyst and project manager with a background in executive support. I help leaders make informed decisions and build workflows that give teams clear owners, deadlines, and handoffs. This portfolio includes a real operations launch and practical samples in approvals, executive reporting, and offsite planning.
 
 ## Start here
 

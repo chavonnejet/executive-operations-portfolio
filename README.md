@@ -24,7 +24,7 @@ Follow a hiring request from missing information to a documented decision and a 
 
 A cross-department business review that shows which metrics improved, which still missed target, and what leadership needs to decide.
 
-[See the reporting kit](kpi-reporting/README.md) · [Read the executive brief](kpi-reporting/executive-brief.md) · [Open the separate Excel verification example](kpi-reporting/Executive_KPI_Reporting_Kit.xlsx)
+[See the reporting kit](kpi-reporting/README.md) · [Read the executive brief](kpi-reporting/executive-brief.md) · [See the separate contact center example](kpi-reporting/contact-center-example.md)
 
 ### Executive Travel & Event Logistics Kit
 

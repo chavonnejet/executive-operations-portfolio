@@ -1,0 +1,6 @@
+Name,Description,Section,Assignee
+"REQ-101 | Operations Coordinator","Fictional backfill. Funding is marked confirmed. Validate the request before sending it to the budget approver. Current owner role: Ops Intake. Next action: Check the business case and funding.","New requests",""
+"REQ-102 | Workforce Analyst","Return the original request to the manager. Do not queue it for approval until funding is confirmed. Current owner role: Hiring Manager. Next action: Add the funding confirmation.","Needs information",""
+"REQ-103 | Service Lead","Illustrative status: overdue. Ops Intake escalates to the designated backup contact. The approver remains accountable until reassignment is recorded. Current owner role: Budget Approver. Next action: Decide or confirm a revised date.","Pending decision",""
+"REQ-104 | Scheduling Specialist","The approval decision and decision date have been recorded. Recruiting can now start the search. Current owner role: Recruiting. Next action: Open the search after approval.","Approved",""
+"REQ-105 | Reporting Associate","Illustrative decision: funding not authorized. Notify the requester and close the item. Do not send to Recruiting. Current owner role: Ops Intake. Next action: Record the reason and close.","Not approved",""

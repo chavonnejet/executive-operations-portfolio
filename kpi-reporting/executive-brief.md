@@ -1,27 +1,23 @@
-# November 2026 Executive KPI Brief
+# November Executive KPI Brief
 
-**Fictional portfolio example · Snapshot prepared for a December 4 operating review**
+**Fictional monthly business review · December 4, 2026 · Sales, Operations, and Revenue Cycle Management**
 
-## What leadership needs to know
+**Decision requested:** Have Operations bring a breakdown of missed starts and recommended fixes to the next leadership check-in. Assign RCM to review why first-submission claims needed correction. Don’t infer the cause or approve additional staffing from these aggregate figures alone.
 
-Three of six November results are confirmed. Two meet target. **Calls answered improved to 78%, up from 72%, but still finished 2 percentage points below the 80% target.** Keep the three held measures out of the November performance readout until their owners resolve the issues below.
+## What changed
 
-| Confirmed November result | October | November | Target | Takeaway |
-| --- | ---: | ---: | ---: | --- |
-| Calls answered | 72% | 78% | 80% | Improved 6 pp; still 2 pp below target. |
-| Same-day follow-up | 88% | 93% | 90% | Improved 5 pp and met target. |
-| On-time handoffs | 91% | 96% | 95% | Improved 5 pp and met target. |
+- **Sales:** Qualified referral conversion rose from 22.0% to 24.8%, clearing the 24% target. New account activations rose from 68 to 76, above the target of 75.
+- **Operations:** On-time starts improved from 88% to 93% but missed the 95% target. Median time from complete referral to start fell from 3.6 to 3.1 days and remains above the 3.0-day limit.
+- **Revenue cycle:** Initial denials fell to 7.1%, below the 8.0% ceiling. Clean claim rate improved to 95%, one percentage point below the 96% target. These two rates measure different populations and are not complements.
 
-## Decision requested
+## Follow-up for the next review
 
-Ask the Client Services Lead to review call volume and coverage by time block and return with options on December 9. The overall rate shows a gap; it does not establish that staffing caused it. Do not commit additional staffing on this data alone.
-
-## Held from the November scorecard
-
-| Measure | Why held | Owner and next step |
+| Owner | Deliverable | Due |
 | --- | --- | --- |
-| Checklist completion | Tentative; owner sign-off pending. | Delivery Ops Lead to reconcile the audit sample and confirm by December 7. |
-| Tickets resolved within SLA | No November result submitted. | Service Desk Lead to provide the November export by December 7. |
-| Access requests within SLA | Supporting denominator is not verified. | Access Lead to verify the eligible request count by December 8. |
+| Operations Lead | Break down late starts by documented reason; propose one corrective action and an owner. | Dec 9 |
+| RCM Lead | Identify the most frequent first-submission correction categories and recommend a prevention step. | Dec 9 |
+| Sales Ops, Operations, and RCM leads | Verify their held figures and log the source before publication. | Dec 7–8 |
 
-All targets, rates, dates, and role assignments in this demo are fictional. [Open the reporting kit](README.md).
+**Reporting check:** Six results are confirmed, three meet target, and three additional results are held for verification or submission. No held figure is treated as zero or counted as meeting or missing target.
+
+[Open the cross-department scorecard](README.md) · [Back to the portfolio](../README.md)

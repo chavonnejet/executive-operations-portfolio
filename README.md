@@ -1,15 +1,23 @@
 # Executive Operations Portfolio
 
-**Chavonne Jeter · Executive support and business process improvement**
+**Chavonne Jeter | Executive support and business process improvement**
 
-**Recruiter quick view:** [Selected Work PDF](Chavonne_Jeter_Selected_Work.pdf)
+I support senior leaders and build the systems their teams use to keep decisions, deadlines, and handoffs on track.
 
-Three work samples show how I approach recurring leadership reporting, operational handoffs, and executive meeting logistics. The examples use fictional data and scenarios. They draw on my professional work, but the materials were recreated for this portfolio with AI assistance. No employer files, systems, or results are represented here.
+**Start here: [Selected Work PDF](Chavonne_Jeter_Selected_Work.pdf)**  
+A one-page overview with direct links to the full work samples and case study.
 
-| Work sample | What to look at | What it shows |
-| --- | --- | --- |
-| [Executive KPI Reporting Kit](kpi-reporting/README.md) | [Executive brief](kpi-reporting/executive-brief.md) · [Excel workbook](kpi-reporting/Executive_KPI_Reporting_Kit.xlsx) | Turning department updates into a scorecard that separates verified performance from results still needing review. |
-| [Request Handoff Automation](request-handoff/README.md) | Workflow map, rules, and acceptance tests | Making ownership explicit and preventing an incomplete or duplicate handoff. |
-| [Executive Offsite Operations Kit](executive-offsite/README.md) | Run of show, decision log, and schedule-change message | Keeping executive decisions and attendee logistics on track when a meeting plan changes. |
+## Real project: launching an operation from scratch
 
-**Start here:** [November executive brief](kpi-reporting/executive-brief.md). It shows what changed, which results are held, and what decision leadership needs to make.
+[How I launched a passport and visa operation from scratch](passport-operations-launch/README.md)  
+I set up intake, wrote procedures and training guides, and supervised a team. The operation passed a formal inspection. This is a narrative of work I did, without employer materials or identifying details about applicants or staff.
+
+## Work samples
+
+These three demonstrations use fictional scenarios and data. I adapted them from the kinds of work I’ve done and used AI assistance in creating the materials. The results shown in the demos are illustrative, not employer results.
+
+| Sample | Open it for |
+| --- | --- |
+| [Executive KPI Reporting Kit](kpi-reporting/README.md) | A scorecard that keeps unverified figures out of leadership reporting. Start with the [one-page executive brief](kpi-reporting/executive-brief.md) or open the [Excel workbook](kpi-reporting/Executive_KPI_Reporting_Kit.xlsx). |
+| [Request Handoff Automation](request-handoff/README.md) | A workflow map and acceptance tests that show who acts next and prevent duplicate notices. |
+| [Executive Offsite Operations Kit](executive-offsite/README.md) | A timed agenda, a decision log, and the message I would send when the schedule changes. |

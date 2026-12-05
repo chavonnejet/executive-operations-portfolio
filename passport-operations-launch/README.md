@@ -4,6 +4,9 @@
 
 I built and launched a passport and visa processing operation for official travelers. My job was to turn policy requirements into a service the team could run consistently, including when travel was time-sensitive or requirements changed.
 
+**[Open the Passport & Visa Operations Launch board in FigJam](https://www.figma.com/board/CYIs7qKqQkudPl6GKMGyty/Passport---Visa-Operations-Launch-%7C-Chavonne-Jeter?node-id=4-44)**  
+See what I built, how I trained the team, and how staff handled incomplete applications and exceptions.
+
 ## What I owned
 
 - **Set up intake.** I designed the intake process and wrote checklists so staff could review applications and supporting documents for completeness before moving a case forward.

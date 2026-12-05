@@ -2,6 +2,8 @@
 
 **Portfolio demonstration · Fictional distributed leadership team**
 
+**Visual companion:** [Leadership Decision Board](leadership-decision-board/README.md) — see how I’d brief a leader when an offsite and a technology change collide.
+
 ## Meeting brief
 
 The leadership team has 90 minutes to choose a January service priority, assign its owner, and agree what to review in two weeks. The Operations Lead owns the decision; the Executive Coordinator manages the invite, materials, meeting timing, and follow-up.

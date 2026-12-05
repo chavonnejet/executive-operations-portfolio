@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="944" viewBox="0 0 640 944" role="img" aria-labelledby="title desc">
+  <title id="title">Leadership Decision Board — Chavonne Jeter</title>
+  <desc id="desc">Fictional scenario. Network maintenance conflicts with a leadership offsite. Recommend using the backup room if the technology check passes; otherwise ask IT to confirm a new maintenance window. The COO makes the decision, and three owners have deadlines.</desc>
+  <rect width="640" height="944" fill="#f4f6fa"/>
+  <rect width="640" height="145" fill="#192944"/>
+  <g font-family="Liberation Sans, Arial, sans-serif">
+    <text x="32" y="35" font-size="20" font-weight="700" fill="#afc8fa">EXECUTIVE OPERATIONS / CASE EXERCISE</text>
+    <text x="32" y="83" font-size="42" font-weight="700" fill="#ffffff">Leadership Decision Board</text>
+    <text x="32" y="117" font-size="22" fill="#e0eafc">Offsite contingency planning · Chavonne Jeter</text>
+
+    <rect x="25" y="165" width="590" height="132" rx="13" fill="#ffffff" stroke="#ced9e6"/>
+    <text x="44" y="198" font-size="23" font-weight="700" fill="#1b355e">01  WHAT CHANGED</text>
+    <text x="44" y="230" font-size="22" fill="#263956">
+      <tspan x="44">Planned network maintenance overlaps with the</tspan>
+      <tspan x="44" dy="26">leadership offsite in Room A. Room B has a</tspan>
+      <tspan x="44" dy="26">separate network but still needs an AV check.</tspan>
+    </text>
+
+    <rect x="25" y="313" width="590" height="194" rx="13" fill="#ffffff" stroke="#ced9e6"/>
+    <text x="44" y="346" font-size="23" font-weight="700" fill="#1b355e">02  DECISION NEEDED</text>
+    <text x="44" y="378" font-size="22" font-weight="700" fill="#263956">A. Move the offsite to Room B</text>
+    <text x="44" y="405" font-size="21" fill="#3e506c">Keeps maintenance on schedule; needs an AV check.</text>
+    <text x="44" y="440" font-size="22" font-weight="700" fill="#263956">B. Keep Room A and move maintenance</text>
+    <text x="44" y="467" font-size="21" fill="#3e506c">Keeps the room; IT must confirm a new window.</text>
+    <text x="44" y="493" font-size="18" font-weight="700" fill="#1b355e">DECISION OWNER: COO  ·  TUESDAY, 3 P.M. PT</text>
+
+    <rect x="25" y="523" width="590" height="139" rx="13" fill="#e9f4ee" stroke="#b5d0bf"/>
+    <text x="44" y="557" font-size="23" font-weight="700" fill="#1d513c">03  RECOMMENDATION</text>
+    <text x="44" y="591" font-size="22" fill="#263956">
+      <tspan x="44">Choose A if Room B passes its AV check by 2 p.m.</tspan>
+      <tspan x="44" dy="27">Otherwise, ask IT to confirm a new window before</tspan>
+      <tspan x="44" dy="27">the COO approves B. Hold attendee updates until then.</tspan>
+    </text>
+
+    <rect x="25" y="678" width="590" height="208" rx="13" fill="#ffffff" stroke="#ced9e6"/>
+    <text x="44" y="712" font-size="23" font-weight="700" fill="#1b355e">04  OWNERS &amp; DEADLINES</text>
+    <text x="44" y="746" font-size="19" font-weight="700" fill="#365787">2 P.M. PT</text>
+    <text x="165" y="746" font-size="21" fill="#263956">IT: Test Room B and report pass / fail.</text>
+    <line x1="44" y1="765" x2="596" y2="765" stroke="#d9e2ee"/>
+    <text x="44" y="796" font-size="19" font-weight="700" fill="#365787">3 P.M. PT</text>
+    <text x="165" y="796" font-size="21" fill="#263956">COO: Approve an option or hold.</text>
+    <line x1="44" y1="815" x2="596" y2="815" stroke="#d9e2ee"/>
+    <text x="44" y="847" font-size="19" font-weight="700" fill="#365787">3:30 P.M. PT</text>
+    <text x="165" y="847" font-size="21" fill="#263956">Exec Ops: Update the original invite</text>
+    <text x="165" y="871" font-size="21" fill="#263956">and brief attendees once approved.</text>
+
+    <text x="32" y="923" font-size="19" fill="#3e506c">Fictional portfolio demonstration. No employer data.</text>
+  </g>
+</svg>

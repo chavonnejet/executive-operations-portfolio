@@ -16,6 +16,8 @@ I set up intake, wrote procedures and training guides, and supervised a team. Th
 
 These three demonstrations use fictional scenarios and data. I adapted them from the kinds of work I’ve done and used AI assistance in creating the materials. The results shown in the demos are illustrative, not employer results.
 
+**Visual sample:** [Leadership Decision Board](executive-offsite/leadership-decision-board/README.md) — a one-page offsite contingency board with a decision, recommendation, and owners.
+
 | Sample | Open it for |
 | --- | --- |
 | [Executive KPI Reporting Kit](kpi-reporting/README.md) | A scorecard that keeps unverified figures out of leadership reporting. Start with the [one-page executive brief](kpi-reporting/executive-brief.md) or open the [Excel workbook](kpi-reporting/Executive_KPI_Reporting_Kit.xlsx). |

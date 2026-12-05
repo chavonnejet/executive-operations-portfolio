@@ -37,6 +37,6 @@ flowchart TD
 2. **Who owns the decision, and by when?** Operations assigns one accountable approver and records a decision due date. If the deadline passes, Operations follows up or escalates; the request remains pending.
 3. **Can Recruiting begin?** Only a recorded approval unlocks the Recruiting handoff. If the request is declined, record the reason, notify the requester, and close it.
 
-**Try the sample:** [Download the Asana import CSV](asana-import.csv) or [review the setup kit](asana-setup.md) for the intake form, roles, and walkthrough checks. The board above is an illustration, not a screenshot of a live Asana project.
+**Try the sample:** [Download the Asana import CSV](asana-import.csv) or [review the setup kit](asana-setup.md) for the intake form, roles, and walkthrough checks. A private Asana demo was built with the five sample requests. The public preview above is an illustration of that workflow, not a screenshot or a link to the private project.
 
 [Back to the portfolio](../README.md)

@@ -14,7 +14,7 @@ I set up intake, wrote procedures and training guides, and supervised a team. Th
 
 ## Work samples
 
-These three demonstrations use fictional scenarios and data. I adapted them from the kinds of work I’ve done and used AI assistance in creating the materials. The results shown in the demos are illustrative, not employer results.
+The demonstrations below use fictional scenarios and data. I adapted them from the kinds of work I’ve done and used AI assistance in creating the materials. The results shown in the demos are illustrative, not employer results.
 
 **Asana + FigJam:** [Job Requisition Intake & Approvals](job-requisition-approvals/README.md) — a hiring request workflow with a board preview, an Asana import file, and examples of missing information, late decisions, and approvals.
 

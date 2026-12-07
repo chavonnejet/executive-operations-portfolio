@@ -8,6 +8,10 @@ I support senior leaders directly and build the workflows that help their teams 
 
 [Executive Support & Logistics](#executive-support--logistics) · [Business Operations & Process Improvement](#business-operations--process-improvement)
 
+## Featured: AI-Powered Executive Operations Toolkit · Work sample
+
+[Explore the toolkit](ai-executive-operations/README.md) — daily principal briefings, meeting-to-action tracking, inbox triage, calendar checks, AI verification and weekly operations review using a fictional consulting scenario.
+
 ## Executive Support & Logistics
 
 ### C-suite travel and leadership events · Real projects

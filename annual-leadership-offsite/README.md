@@ -4,6 +4,8 @@
 
 > Independent AI-assisted portfolio demonstration. All business circumstances, availability counts, estimates, ratings and recommendations are synthetic. Cities and dates are illustrative; no actual venue, rate, booking or employer record is included.
 
+![Annual planning forecast preview](annual-forecast-preview.svg)
+
 ## Business challenge
 
 A hypothetical B2B software company has 16 distributed leaders. Its COO needs four two-day leadership sessions in 2027 without restarting planning each quarter. The goal is to align operating priorities, resource decisions and follow-through while making travel spending predictable.

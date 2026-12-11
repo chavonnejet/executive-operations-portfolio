@@ -6,6 +6,13 @@ A reusable meeting system for a weekly 30-minute meeting with a C-suite leader. 
 
 ![Weekly executive briefing preview](weekly-brief-preview.svg)
 
+## Downloadable Office work samples
+
+- [Excel — weekly 1:1 workbook](Executive_Weekly_1on1.xlsx?raw=true) — Editable agenda, completed example, decision register and dashboard.
+- [PowerPoint — executive 1:1 briefing](Executive_Weekly_1on1_Brief.pptx?raw=true) — Editable presentation illustrating executive meeting facilitation and follow-through.
+
+*Fictional demonstration files; download and open in Excel or PowerPoint for the editable experience.*
+
 ## The toolkit
 
 | Deliverable | Purpose |

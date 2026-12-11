@@ -1,0 +1,8 @@
+ID,Type,Meeting date,Topic,Decision or action,Owner role,Due date,Status,Related ID,Next step
+D-101,Decision,2027-01-14,Pilot scope,Approve phased two-team pilot subject to readiness,COO,2027-01-14,Approved,,Communicate scope
+D-102,Decision,2027-01-14,Reporting,Use provisional view with missing data marked,COO,2027-01-14,Approved,,Communicate reporting rule
+D-103,Decision,2027-01-14,Leadership forum,Authorize availability poll only,COO,2027-01-14,Approved,,No booking authority
+A-101,Action,2027-01-14,Pilot scope,Confirm pilot readiness and owners,Program partner,2027-01-19,Open,D-101,Report readiness
+A-102,Action,2027-01-14,Reporting,Collect two missing inputs and refresh exception view,Analytics lead,2027-01-18,At risk,D-102,Escalate missing submissions
+A-103,Action,2027-01-14,Leadership forum,Send availability poll,Executive coordinator,2027-01-15,Open,D-103,Collect responses
+A-104,Action,2027-01-14,Meeting closeout,Distribute recap and update tracker,Program partner,2027-01-14,Complete,,Review next week

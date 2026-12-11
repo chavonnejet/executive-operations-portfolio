@@ -8,6 +8,10 @@ I support senior leaders directly and build the workflows that help their teams 
 
 [Executive Support & Logistics](#executive-support--logistics) · [Business Operations & Process Improvement](#business-operations--process-improvement)
 
+## Featured: Executive 1:1 | Weekly Briefing & Decision Management · Work sample
+
+[Explore the weekly executive meeting toolkit](executive-weekly-one-on-one/README.md) — reusable agenda, executive pre-read, decision and action tracking, risk escalation, and post-meeting stakeholder communications using a fictional scenario.
+
 ## Featured: Annual Leadership Offsite Planning & Decision Framework · Work sample
 
 [Explore the annual program](annual-leadership-offsite/README.md) — a fictional four-quarter leadership program with 16 evaluated scenarios, a weighted decision model, annual budget forecast, executive brief, stakeholder poll and Asana-ready planning template.

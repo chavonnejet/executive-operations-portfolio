@@ -37,6 +37,13 @@ flowchart LR
 
 **Annual modeled forecast: $73,472**, including 12% contingency. Four in-person events, 16 budgeted attendees per event, two hotel nights per person. All figures are synthetic USD, not vendor quotes or approved spending.
 
+## Downloadable Office work samples
+
+- [Excel — annual offsite decision model](Annual_Offsite_Decision_Model.xlsx?raw=true) — Editable scenario scoring, cost model and annual forecast.
+- [PowerPoint — executive decision brief](Annual_Offsite_Decision_Brief.pptx?raw=true) — Editable presentation covering recommendations, budget and planning governance.
+
+*Fictional demonstration files; download and open in Excel or PowerPoint for the editable experience.*
+
 ## Deliverables
 
 - [Executive decision brief](decision-brief.md) — recommendation, Q1 comparison, risk register, approval gates and agenda.

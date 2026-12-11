@@ -8,6 +8,10 @@ I support senior leaders directly and build the workflows that help their teams 
 
 [Executive Support & Logistics](#executive-support--logistics) · [Business Operations & Process Improvement](#business-operations--process-improvement)
 
+## Featured: Annual Leadership Offsite Planning & Decision Framework · Work sample
+
+[Explore the annual program](annual-leadership-offsite/README.md) — a fictional four-quarter leadership program with 16 evaluated scenarios, a weighted decision model, annual budget forecast, executive brief, stakeholder poll and Asana-ready planning template.
+
 ## Featured: AI-Powered Executive Operations Toolkit · Work sample
 
 [Explore the toolkit](ai-executive-operations/README.md) — daily principal briefings, meeting-to-action tracking, inbox triage, calendar checks, AI verification and weekly operations review using a fictional consulting scenario.

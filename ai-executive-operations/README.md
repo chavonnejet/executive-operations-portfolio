@@ -4,6 +4,15 @@
 
 A fictional small consulting firm scenario showing how to turn meeting notes, inbox requests and brief instructions into completed administrative work. All names, deadlines and records below are illustrative, not client or employer data.
 
+## Executive AI playbook and agent design
+
+Designed from a lead executive partner's perspective: proactive follow-through, principal priorities, decision readiness, and responsible use of AI across administrative and business operations.
+
+- [28 reusable executive AI prompts](prompt-library.md) — commitment radar, inbox and calendar review, 1:1 briefings, leadership communications, KPI quality, risk tracking, accomplishments and new-role onboarding.
+- [Eight proposed agent roles and validation plan](agent-blueprints.md) — read-only pilot, synthetic acceptance tests, permission boundaries, human approval and measurement plan.
+
+**Status:** independent design-stage work samples. The prompts and blueprints are documented; agents have not been deployed, connected to workplace systems or validated in a production environment.
+
 ## Daily operating rhythm (four-hour workday)
 
 | Time allocation | Activity | Output |

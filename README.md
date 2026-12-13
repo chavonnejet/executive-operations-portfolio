@@ -18,7 +18,7 @@ I support senior leaders directly and build the workflows that help their teams 
 
 ## Featured: AI-Powered Executive Operations Toolkit · Work sample
 
-[Explore the toolkit](ai-executive-operations/README.md) — daily principal briefings, meeting-to-action tracking, inbox triage, calendar checks, AI verification and weekly operations review using a fictional consulting scenario.
+[Explore the toolkit](ai-executive-operations/README.md) — executive briefings, commitment tracking, inbox triage, calendar audits and AI verification using fictional data. Includes a [28-prompt executive playbook](ai-executive-operations/prompt-library.md) and [eight proposed agent roles with a validation plan](ai-executive-operations/agent-blueprints.md). Design-stage work samples, not deployed workplace agents.
 
 ## Executive Support & Logistics
 

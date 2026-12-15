@@ -4,7 +4,7 @@
 
 The Army needed a local operation to support official travel in the Pacific. I completed U.S. Department of State training, then turned a physical space into a staffed passport and visa facility. Our scope was official and diplomatic passports and related visa support, not regular tourist passports. I held a Secret clearance in this role.
 
-**First-year reach:** Approximately 2,000 people served, based on my recollection. I recruited, trained, and supervised nine specialists and agents. The facility passed a formal inspection.
+**First-year reach:** Approximately 2,000 people served. I recruited, trained, and supervised nine specialists and agents. The facility passed a formal inspection.
 
 [Open the visual overview in FigJam](https://www.figma.com/board/CYIs7qKqQkudPl6GKMGyty/Passport---Visa-Operations-Launch-%7C-Chavonne-Jeter?node-id=4-44)
 

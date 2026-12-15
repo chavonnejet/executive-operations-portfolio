@@ -6,6 +6,8 @@
 
 I support senior leaders directly and build the workflows that help their teams make decisions and follow through. I spent 13 years in DoD civilian service (2011–2024), including support for leadership at the Commanding General level, and now work in business process analysis and operations program coordination in healthcare.
 
+[LinkedIn](https://www.linkedin.com/in/ChavonneJeter) · [Email](mailto:Chavonnejeter@gmail.com)
+
 [Real projects](#real-projects) · [Work samples](#work-samples) · [One-page overview (PDF)](Chavonne_Jeter_Selected_Work.pdf)
 
 <a name="real-projects"></a>
